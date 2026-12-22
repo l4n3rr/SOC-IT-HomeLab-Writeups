@@ -123,7 +123,7 @@ Failed... it worked better when I attempted again with -smb2support, still faile
 I learned late that I needed to copy and paste *the entire hash*. I remember an answer on THM only working with part of an entire blob instead of the entire blob and applied it here. I learned otherwise in my homelab.
 
 
-<img width="634" height="422" alt="Screenshot 2026-10-20 102952" src="https://github.com/user-attachments/assets/e42db3a8-7822-4fe8-9853-bf5d0b82b32e" />
+<img width="634" height="422" alt="image" src="https://github.com/user-attachments/assets/a113189a-e02c-4f66-8c77-62d591d64854" />
 
 
 
