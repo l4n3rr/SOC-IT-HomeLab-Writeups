@@ -160,7 +160,7 @@ Bingo
 
 
 
-<img width="798" height="320" alt="Screenshot 2026-10-20 111948" src="https://github.com/user-attachments/assets/beb79e7e-6f9d-455a-8210-b2b4e180908d" />
+<img width="798" height="320" alt="image" src="https://github.com/user-attachments/assets/ed052b14-aee3-4ebc-9542-327895654612" />
 
 
 
