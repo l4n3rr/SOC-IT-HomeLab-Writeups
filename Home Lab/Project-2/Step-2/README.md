@@ -41,7 +41,7 @@ I didn't see any valuable information until I attempted the mistyped name resolu
 
 
 
-<img width="1567" height="478" alt="Screenshot (113)" src="https://github.com/user-attachments/assets/5bba26af-1e0b-438c-8414-44ff332a594e" />
+<img width="1567" height="478" alt="image" src="https://github.com/user-attachments/assets/dade8004-74ff-4b93-9299-7da799e2abb8" />
 
 
 
